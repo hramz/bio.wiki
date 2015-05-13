@@ -1,0 +1,11 @@
+Welcome to the bio wiki!
+
+Базовая информация для погружения ныряльщиков :) ...
+
+https://ru.wikipedia.org/wiki/Контакт_(фильм)
+https://ru.wikipedia.org/wiki/Контакт_(роман)
+https://ru.wikipedia.org/wiki/Саган,_Карл
+https://ru.wikipedia.org/wiki/SETI
+https://ru.wikipedia.org/wiki/Пи_(число) + поиск в гугле "факты о числе пи"
+
+Ключи "число пи", "звезды с малым моментом количества движения"
