@@ -19,4 +19,5 @@ https://ru.wikipedia.org/wiki/Энтропия
 # Ключевые смыслы по запросу
 
 https://ru.wikipedia.org/wiki/Суррогаты_(фильм)
+
 https://ru.wikipedia.org/wiki/Синтаксис_(программирование)
