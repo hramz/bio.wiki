@@ -15,6 +15,7 @@ https://ru.wikipedia.org/wiki/Пи_(число) + поиск в гугле "фа
 # ЭнтроПИя
 
 https://ru.wikipedia.org/wiki/Энтропия
+http://www.amazon.com/Genetic-Entropy-John-C-Sanford/dp/0981631606 (по запросу в hramzru@mail.ru можно получить доступ к pdf книге английской версии и русскому переводу выполненному автоматическим переводчиком)
 
 # Ключевые смыслы по запросу в [![Join the chat at https://gitter.im/hramz/bio](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/hramz/bio?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
@@ -22,3 +23,15 @@ https://ru.wikipedia.org/wiki/Энтропия
 https://ru.wikipedia.org/wiki/Суррогаты_(фильм)
 
 https://ru.wikipedia.org/wiki/Синтаксис_(программирование)
+
+# Генетика, биоинформатика
+
+http://www.ozon.ru/context/detail/id/20880691/
+http://bioinformaticsinstitute.ru/
+http://rosalind.info/problems/locations/
+
+# Вероятностное программирование
+
+https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B9%D0%B5%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B5%D1%82%D1%8C
+
+https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80
