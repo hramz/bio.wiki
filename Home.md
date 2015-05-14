@@ -12,8 +12,11 @@ https://ru.wikipedia.org/wiki/Пи_(число) + поиск в гугле "фа
 
 Ключи "число пи", "звезды с малым моментом количества движения"
 
-https://ru.wikipedia.org/wiki/Суррогаты_(фильм) (ключевой смысл по запросу)
-
 # ЭнтроПИя
 
 https://ru.wikipedia.org/wiki/Энтропия
+
+# Ключевые смыслы по запросу
+
+https://ru.wikipedia.org/wiki/Суррогаты_(фильм)
+https://ru.wikipedia.org/wiki/Синтаксис_(программирование)
