@@ -15,7 +15,10 @@ https://ru.wikipedia.org/wiki/Пи_(число) + поиск в гугле "фа
 # ЭнтроПИя
 
 https://ru.wikipedia.org/wiki/Энтропия
+
 http://www.amazon.com/Genetic-Entropy-John-C-Sanford/dp/0981631606 (по запросу в hramzru@mail.ru можно получить доступ к pdf книге английской версии и русскому переводу выполненному автоматическим переводчиком)
+
+http://www.youtube.com/watch?v=eY98io7JH-c (можно включить титры с переводом на русский)
 
 # Ключевые смыслы по запросу в [![Join the chat at https://gitter.im/hramz/bio](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/hramz/bio?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
