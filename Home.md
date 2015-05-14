@@ -16,7 +16,8 @@ https://ru.wikipedia.org/wiki/Пи_(число) + поиск в гугле "фа
 
 https://ru.wikipedia.org/wiki/Энтропия
 
-# Ключевые смыслы по запросу в https://gitter.im/hramz/bio
+# Ключевые смыслы по запросу в [![Join the chat at https://gitter.im/hramz/bio](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/hramz/bio?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
 
 https://ru.wikipedia.org/wiki/Суррогаты_(фильм)
 
