@@ -16,7 +16,7 @@ https://ru.wikipedia.org/wiki/Пи_(число) + поиск в гугле "фа
 
 https://ru.wikipedia.org/wiki/Энтропия
 
-http://www.amazon.com/Genetic-Entropy-John-C-Sanford/dp/0981631606 (по запросу в hramzru@mail.ru можно получить доступ к pdf книге английской версии и русскому переводу выполненному автоматическим переводчиком)
+http://www.amazon.com/Genetic-Entropy-John-C-Sanford/dp/0981631606 (по запросу можно получить доступ к pdf книге английской версии и русскому переводу выполненному автоматическим переводчиком)
 
 http://www.youtube.com/watch?v=eY98io7JH-c (можно включить титры с переводом на русский)
 
@@ -42,3 +42,9 @@ https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B9%D0%B5%D1%81%D0%BE%D0%B2%D1%81%D
 https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80
 
 https://github.com/adminnemo/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers
+
+http://boomstarter.ru/projects/93363/kvantovye_vychisleniya_i_funktsionalnoe_programmirovanie (детали по запросу)
+
+# Контакт для вопросов, предложений
+
+hramzru@mail.ru
