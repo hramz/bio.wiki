@@ -37,7 +37,8 @@ http://rosalind.info/problems/locations/
 
 # Вероятностное программирование
 
-Более 15 языков вероятностного программирования http://probabilistic-programming.org/wiki/Home
+Более 15 языков вероятностного программирования
+http://probabilistic-programming.org/wiki/Home
 
 http://habrahabr.ru/post/244625/
 
