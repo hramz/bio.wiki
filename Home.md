@@ -50,6 +50,8 @@ https://github.com/adminnemo/Probabilistic-Programming-and-Bayesian-Methods-for-
 
 http://boomstarter.ru/projects/93363/kvantovye_vychisleniya_i_funktsionalnoe_programmirovanie (детали по запросу)
 
+http://www.rqc.ru/
+
 # Для вопросов, предложений и получения доступов к закрытом архиву
 
 hramzru@mail.ru
