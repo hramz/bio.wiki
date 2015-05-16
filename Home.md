@@ -36,7 +36,9 @@ https://ru.wikipedia.org/wiki/Синтаксис_(программировани
 # Генетика, биоинформатика
 
 http://www.ozon.ru/context/detail/id/20880691/
+
 http://bioinformaticsinstitute.ru/
+
 http://rosalind.info/problems/locations/
 
 # Генетическое программирование
